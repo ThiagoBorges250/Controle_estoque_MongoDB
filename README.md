@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Controle de Estoque – Python + MongoDB Atlas
 
 CRUD simples no terminal para gerenciar produtos de um estoque.
@@ -33,3 +34,6 @@ CRUD simples no terminal para gerenciar produtos de um estoque.
   "criado_em": "2026-11-04T11:30:00"
 }
 ```
+=======
+# Controle_estoque_MongoDB
+>>>>>>> ace2dd499aed4d486964e7410850792cd2bf96ac
